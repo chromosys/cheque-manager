@@ -1,63 +1,29 @@
 # Cheque Manager by ChromoSys
 
-**Cheque Manager** is an Android app for tracking issued and received
-cheques — pending, overdue, cleared, bounced, and cancelled — with a
-clear dashboard, due-date calendar, reminders, and PDF reports.
-
-Your cheques and business information are saved securely in your own
-cloud account, so you can log in on another phone and continue where
-you left off. Cheque photos stay on your device only.
+Android app for businesses to track and manage issued and received cheques — due dates, amounts, parties, bank-account numbers, reminders, calendar views, search and filtering, and PDF reports.
 
 ## Download
 
-**[⬇ Download the latest version (Android APK)](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque-Manager.apk)**
+**[Download Cheque Manager (Android APK)](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque-Manager.apk)**
 
-This link always gives you the newest version.
+This link always gives the latest version. The app checks for updates by itself and prompts **Update Now** when a new version is available — no need to download again manually.
 
-## Install
+## Getting started
 
-1. Tap the download link above on your Android phone.
-2. Open the downloaded `Cheque-Manager.apk` file.
-3. If Android asks, allow **Install unknown apps** for your browser
-   or Files app (this is normal for apps installed outside the
-   Play Store).
-4. Tap **Install**, then open Cheque Manager and create your account
-   with your email and a password. Use a real email address — it is
-   needed if you ever forget your password.
+1. Download and install the APK above. Android may ask you to allow installing from your browser — this is normal for apps installed outside the Play Store.
+2. Create your account with your email and password.
+3. Enter the 6-digit verification code sent to your email. If you do not see it, check your **Spam/Junk** folder and mark it **Not Spam**.
+4. Add your business name in Settings, then start adding cheques.
 
-Requires Android 5.1 or newer.
+## How it works
 
-## Updates
-
-You do not need to check for updates yourself. When a new version is
-released, the app shows an **Update Now** message when you open it —
-tap it, download, and tap **Install**. Your account, cheques, and
-business information are preserved.
-
-You can also check anytime in **Settings → Check for updates**, or
-simply use the download link above again.
-
-## Features
-
-- Dashboard: Pending In, Pending Out, and Net Position with cheque
-  counts including overdue
-- Net position for the next 7 / 14 / 30 / 45 days, per bank account
-- Calendar with colour totals: cleared (green), overdue (red),
-  pending (blue)
-- Add, edit, search, filter, and sort cheques; mandatory
-  Bank-Account No (for example `BOC-123456789`)
-- Cheque photo attachment (camera or upload) — photos are saved on
-  your device only and are never uploaded
-- Due-date reminders
-- PDF reports (A4) with Save / Share
-- Backup download and bulk upload (CSV / backup file)
-- Forgot-password reset with a 6-digit email code
-- Each user sees only their own data
+- Your business and cheque records are saved to your account in the cloud, so you see the same data when you sign in on another device. Each user sees only their own data.
+- The app also works offline with your saved data and syncs when you are back online.
+- Cheque photos are optional and stay **on your phone only** — they are not uploaded to the cloud or shared to other devices. The app works fully without photos.
+- PDF reports can be saved or shared and opened by anyone, with or without the app.
 
 ## Support
 
-Email: **chromosys001@gmail.com**
-
----
+Email: chromosys001@gmail.com
 
 © 2026 ChromoSys. All rights reserved.
