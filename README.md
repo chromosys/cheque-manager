@@ -33,7 +33,7 @@ This permanent link always gives the **latest version**. After installing, you d
 
 ### Home dashboard — your cash position at a glance
 - **Pending In, Pending Out, and Net Position** totals with cheque counts, including overdue cheques.
-- **7 / 14 / 30 / 45-day net position** boxes, with each bank-account's total In and Out, so you can plan payments and collections ahead.
+- **7 / 30-day net position** boxes, with each bank-account's total In and Out, so you can plan payments and collections ahead.
 - A compact **reminder box** shows how many cheques are due soon; tap it to expand the related cheques, with overdue items highlighted.
 - The **Overdue / due today** box opens a short **Today summary**: receive today, pay today, net today, overdue total, and today's cheque list. If nothing is due, it says **“No cheques today!”** and shows the next due cheque.
 - A live **date and time** box opens the **calendar**: each date shows that day's net amount, coloured red for overdue, blue for today, and green for upcoming. Tap a date to see that day's cheques.
