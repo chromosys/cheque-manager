@@ -2,7 +2,7 @@
 
 **Track every issued and received cheque from your Android phone — due dates, amounts, parties, reminders, calendar, search, PDF reports, and cloud sync across your devices, so no cheque is forgotten and your cash position is always clear.**
 
-Cheque Manager is made for shops, pharmacies, distributors, and other businesses that handle post-dated cheques every day. Instead of notebooks and spreadsheets, you record each cheque once and the app keeps showing what is pending, what is overdue, what is due today, and what money is coming in and going out over the next 7, 14, 30, and 45 days.
+Cheque Manager is made for shops, pharmacies, distributors, and other businesses that handle post-dated cheques every day. Instead of notebooks and spreadsheets, you record each cheque once and the app keeps showing what is pending, what is overdue, what is due today, and what money is coming in and going out over the next 7 and 30 days.
 
 ## Download
 
