@@ -10,7 +10,7 @@ withdrawals or accounting clutter.
 
 ## Download
 
-**[Download Cheque Manager.apk](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque%20Manager.apk)**
+**[Download Cheque Manager.apk](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque-Manager.apk)**
 
 Version 2.7 · Android
 
