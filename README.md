@@ -23,10 +23,9 @@ bank accounts and cash — with a clear answer to
 
 **[Download Cheque-Manager.apk](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque-Manager.apk)**
 
-Version 2.6
+Version 2.7
 
 ## Install
-
 1. Tap the download link above on your Android phone
 2. Allow "install unknown apps" for your browser if asked
 3. Install — updates install over the previous version, data intact
