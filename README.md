@@ -23,7 +23,7 @@ bank accounts and cash — with a clear answer to
 
 **[Download Cheque-Manager.apk](https://github.com/chromosys/cheque-manager/releases/latest/download/Cheque-Manager.apk)**
 
-Version 2.5
+Version 2.6
 
 ## Install
 
